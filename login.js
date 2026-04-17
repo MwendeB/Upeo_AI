@@ -29,14 +29,14 @@ import {
 
 // === YOUR FIREBASE CONFIG ===
 const firebaseConfig = {
-    apiKey: "AIzaSyABY4_PpsBFULAKGh012QRUhaWBqBVhfJo",
-    authDomain: "smart-beauty-platform.firebaseapp.com",
-    databaseURL: "https://smart-beauty-platform-default-rtdb.europe-west1.firebasedatabase.app",
-    projectId: "smart-beauty-platform",
-    storageBucket: "smart-beauty-platform.firebasestorage.app",
-    messagingSenderId: "875835334083",
-    appId: "1:875835334083:web:84c75a3dc79da673303176",
-    measurementId: "G-CCKMQ2VMHL"
+  apiKey: "AIzaSyCphYOD1X86UfPbSxQzfe6TlIPAOIKmiCU",
+  authDomain: "safe-chat-fd916.firebaseapp.com",
+  databaseURL: "https://safe-chat-fd916-default-rtdb.firebaseio.com",
+  projectId: "safe-chat-fd916",
+  storageBucket: "safe-chat-fd916.firebasestorage.app",
+  messagingSenderId: "30387382386",
+  appId: "1:30387382386:web:6a737cae721493fcad7aeb",
+  measurementId: "G-TR1ZPBHF7N"
 };
 
 
